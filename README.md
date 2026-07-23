@@ -1,6 +1,6 @@
 # virt-framework
 
-VM-based end-to-end testing framework for [Snapshot Manager](https://github.com/snapshotmanager/snapm).
+VM-based end-to-end testing framework for Linux storage projects.
 
 ## Overview
 

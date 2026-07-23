@@ -3,6 +3,8 @@ name = "virt-framework"
 version = "0.1.0"
 authors = [
     { name="Bryn M. Reeves", email="bmr@redhat.com" },
+]
+maintainers = [
     { name="Todd Gill", email="tgill@redhat.com" },
 ]
 description = "VM-based end-to-end testing framework for Snapshot Manager"

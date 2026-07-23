@@ -153,9 +153,7 @@ Apache-2.0
 
 ## Authors
 
-- Bryn M. Reeves <bmr@redhat.com>
-- Todd Gill <tgill@redhat.com>
-
-## History
-
-This framework was originally developed as part of the snapm project and extracted into a standalone repository to enable reuse across snapm-ecosystem projects.
+Originally written by Bryn M. Reeves <bmr@redhat.com> as part of the
+[snapm](https://github.com/snapshotmanager/snapm) project. Extracted
+into a standalone repository and adapted for independent use by
+Todd Gill <tgill@redhat.com>.
